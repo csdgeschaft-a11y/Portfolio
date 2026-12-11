@@ -24,6 +24,9 @@ const CHIPS: Chip[] = [
   { label: "GSAP", slug: "gsap", bg: "#0AE448", fg: "#0a0a0a" },
   { label: "Git", slug: "git", bg: "#F05032", fg: "#fff" },
   { label: "GitHub", slug: "github", bg: "#181717", fg: "#fff" },
+  { label: "Laravel", slug: "laravel", bg: "#FF2D20", fg: "#ffffff" },
+  { label: "MongoDB", slug: "mongodb", bg: "#116149", fg: "#ffffff" },
+  { label: "Vercel", slug: "vercel", bg: "#0a0a0a", fg: "#ffffff" },
 ];
 
 const CHIP_RADIUS = 14;
