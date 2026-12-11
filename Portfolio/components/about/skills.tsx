@@ -3,10 +3,10 @@ import type { ReactNode } from "react";
 import { T } from "@/components/ui/lang";
 
 const GROUPS = [
-  { title: <T en="Intermediate" fr="Niveau intermédiaire" />, items: ["HTML / CSS", "JavaScript", "React", "PHP", "MySQL"] },
-  { title: <T en="Beginner" fr="Niveau débutant" />, items: ["Node.js", "Express.js"] },
-  { title: <T en="Animation and tools" fr="Animation et outils" />, items: ["Three.js", "GSAP", "Git", "GitHub"] },
-  { title: <T en="Languages" fr="Langues" />, items: [<T key="a" en="Arabic (native)" fr="Arabe (langue maternelle)" />, <T key="f" en="French (intermediate)" fr="Français (intermédiaire)" />, <T key="e" en="English (intermediate)" fr="Anglais (intermédiaire)" />] },
+  { title: <T en="Languages" fr="Langages" />, items: ["HTML", "CSS", "JavaScript", "PHP", "Python"] },
+  { title: <T en="Frameworks and libraries" fr="Frameworks et bibliothèques" />, items: ["React", "Node.js", "Express.js", "Three.js", "GSAP"] },
+  { title: <T en="Database and tools" fr="Base de données et outils" />, items: ["MySQL", "Git", "GitHub"] },
+  { title: <T en="Spoken languages" fr="Langues parlées" />, items: [<T key="a" en="Arabic (native)" fr="Arabe (langue maternelle)" />, <T key="f" en="French (intermediate)" fr="Français (intermédiaire)" />, <T key="e" en="English (intermediate)" fr="Anglais (intermédiaire)" />] },
 ];
 
 export function Skills(): ReactNode {
