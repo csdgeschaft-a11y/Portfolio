@@ -4,8 +4,8 @@ import { T } from "@/components/ui/lang";
 
 const GROUPS = [
   { title: <T en="Languages" fr="Langages" />, items: ["HTML", "CSS", "JavaScript", "PHP", "Python"] },
-  { title: <T en="Frameworks and libraries" fr="Frameworks et bibliothèques" />, items: ["React", "Node.js", "Express.js", "Three.js", "GSAP"] },
-  { title: <T en="Database and tools" fr="Base de données et outils" />, items: ["MySQL", "Git", "GitHub"] },
+  { title: <T en="Frameworks and libraries" fr="Frameworks et bibliothèques" />, items: ["React", "Laravel", "Node.js", "Express.js", "Three.js", "GSAP"] },
+  { title: <T en="Database and tools" fr="Base de données et outils" />, items: ["MySQL", "MongoDB", "Git", "GitHub"] },
   { title: <T en="Spoken languages" fr="Langues parlées" />, items: [<T key="a" en="Arabic (native)" fr="Arabe (langue maternelle)" />, <T key="f" en="French (intermediate)" fr="Français (intermédiaire)" />, <T key="e" en="English (intermediate)" fr="Anglais (intermédiaire)" />] },
 ];
 
