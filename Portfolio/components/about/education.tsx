@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 import { T } from "@/components/ui/lang";
 
-type Entry = { mark: string; title: ReactNode; detail: ReactNode; period: ReactNode; href?: string };
+type Entry = { mark: string; image?: string;title: ReactNode; detail: ReactNode; period: ReactNode; href?: string };
 
 const EDUCATION: Entry[] = [
   {
@@ -28,6 +28,7 @@ const EDUCATION: Entry[] = [
 const CERTIFICATES: Entry[] = [
   {
     mark: "AI",
+    image: "/certs/claude.webp",
     title: "AI Fluency: Framework and Foundations",
     detail: "Claude Academy",
     period: <T en="Dec 2026" fr="déc. 2026" />,
@@ -35,12 +36,14 @@ const CERTIFICATES: Entry[] = [
   },
   {
     mark: "AI",
+    image: "/certs/genai.webp",
     title: "An Introduction to Generative AI",
     detail: "Skillsoft",
     period: <T en="Mar 2026" fr="mars 2026" />,
   },
   {
     mark: "AI",
+    image: "/certs/work.webp",
     title: <T en="AI at Work" fr="L’IA au travail" />,
     detail: "Skillsoft",
     period: <T en="Feb 2026" fr="févr. 2026" />,
@@ -61,9 +64,13 @@ function List({ heading, entries }: { heading: ReactNode; entries: Entry[] }): R
         <ul className="flex flex-col gap-2">
           {entries.map((e, i) => (
             <li key={i} className="bg-background border-foreground/5 flex items-center gap-4 rounded-3xl border p-2 pr-4">
-              <span aria-hidden="true" className="border-foreground/15 text-foreground/60 inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-[14px] border text-[16px] font-semibold">
-                {e.mark}
-              </span>
+                {e.image ? (
+                <img src={e.image} alt="" width={96} height={68} loading="lazy" className="border-foreground/15 h-12 w-[68px] shrink-0 rounded-[10px] border object-cover" />
+              ) : (
+                <span aria-hidden="true" className="border-foreground/15 text-foreground/60 inline-flex h-12 w-[68px] shrink-0 items-center justify-center rounded-[10px] border text-[16px] font-semibold">
+                  {e.mark}
+                </span>
+              )}
               <div className="flex min-w-0 flex-col">
                 <span className="text-foreground text-[16px] font-semibold tracking-tight sm:text-[17px]">{e.title}</span>
                 <span className="text-foreground/65 mt-0.5 text-[14px] tracking-tight">
