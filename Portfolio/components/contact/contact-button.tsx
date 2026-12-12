@@ -12,11 +12,18 @@ export function ContactButton(): ReactNode {
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
 
-  const handleCopy = async (): Promise<void> => {
+    const handleCopy = async (): Promise<void> => {
+    const done = (): void => {
+      setCopied(true);
+      setOpen(true);
+      window.setTimeout(() => {
+        setCopied(false);
+        setOpen(false);
+      }, 2200);
+    };
     try {
       await navigator.clipboard.writeText(EMAIL);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 1600);
+      done();
     } catch {
       const ta = document.createElement("textarea");
       ta.value = EMAIL;
@@ -26,10 +33,9 @@ export function ContactButton(): ReactNode {
       ta.select();
       try {
         document.execCommand("copy");
-        setCopied(true);
-        window.setTimeout(() => setCopied(false), 1600);
       } catch {}
       document.body.removeChild(ta);
+      done();
     }
   };
 
