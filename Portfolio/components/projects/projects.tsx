@@ -16,7 +16,6 @@ type Project = {
   imageRatio: number;
   image: string;
   imageAlt: string;
-  video?: string;
 };
 
 const PROJECTS: Project[] = [
@@ -38,10 +37,9 @@ const PROJECTS: Project[] = [
     title: <T en="Always with the people you love." fr="Toujours avec eux." />,
     description: <T en="My next app, made to stay close to your loved ones." fr="Ma prochaine application, pour rester proche de ses proches." />,
     meta: <T en="Coming soon" fr="Bientôt disponible" />,
-    imageRatio: 4 / 5,
-    image: "/hifd-poster.jpg",
-    imageAlt: "Hifd",
-    video: "/hifd.mp4",
+    imageRatio: 1352 / 764,
+    image: "/hifd.png",
+      imageAlt: "Hifd app dashboard",
   },
 ];
 
@@ -123,18 +121,6 @@ function ProjectCard({
           style={{ aspectRatio: project.imageRatio }}
         >
           <div className="project-card__image-inner">
-            {project.video ? (
-              <video
-                src={project.video}
-                poster={project.image}
-                autoPlay
-                muted
-                loop
-                playsInline
-                aria-label={project.imageAlt}
-                className="h-full w-full object-cover"
-              />
-            ) : (
             <Image
               src={project.image}
               alt={project.imageAlt}
@@ -143,7 +129,6 @@ function ProjectCard({
               className="object-cover"
               priority={index < 2}
             />
-            )}
           </div>
         </div>
 
