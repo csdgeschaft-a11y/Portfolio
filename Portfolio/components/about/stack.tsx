@@ -27,6 +27,7 @@ const CHIPS: Chip[] = [
   { label: "Laravel", slug: "laravel", bg: "#FF2D20", fg: "#ffffff" },
   { label: "MongoDB", slug: "mongodb", bg: "#116149", fg: "#ffffff" },
   { label: "Vercel", slug: "vercel", bg: "#0a0a0a", fg: "#ffffff" },
+  { label: "Python", slug: "python", iconUrl: "/python.svg", bg: "#3776ab", fg: "#ffffff" },
 ];
 
 const CHIP_RADIUS = 14;

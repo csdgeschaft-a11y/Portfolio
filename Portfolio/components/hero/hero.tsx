@@ -16,10 +16,8 @@ export function Hero(): ReactNode {
           <FadeIn className="flex flex-col gap-4">
             <p className="text-[20px] leading-tight tracking-tight font-medium text-foreground">
               <T en="Hey" fr="Salut" />
-              <span aria-hidden="true" className="mx-0.5">
-                👋
-              </span>
-              , <T en="I’m Said" fr="moi c’est Said" />
+              , 
+              <T en="I’m Said" fr="moi c’est Said" />
             </p>
 
             <h1 className="text-[2.75rem] font-medium leading-[1.05] tracking-tight text-foreground md:text-[2.5rem] lg:text-[3.25rem]">
@@ -28,7 +26,7 @@ export function Hero(): ReactNode {
             </h1>
 
             <p className="max-w-[34ch] text-[22px] leading-[1.4] tracking-tight text-foreground/65">
-              <T en="Second-year student 📍 Meknes | Morocco, Building web applications and interactive interfaces with HTML, CSS, JavaScript, Python, React, PHP and MySQL." fr="Étudiant en deuxième année 📍 Meknès | Morocco, Développer des applications web et des interfaces interactives avec HTML, CSS, JavaScript, Python, React, PHP et MySQL." />
+              <T en="Second-year student Meknes | Morocco, Building web applications and interactive interfaces with HTML, CSS, JavaScript, Python, React, PHP and MySQL." fr="Étudiant en deuxième année Meknès | Morocco, Développer des applications web et des interfaces interactives avec HTML, CSS, JavaScript, Python, React, PHP et MySQL." />
             </p>
 
             <HeroCtas />

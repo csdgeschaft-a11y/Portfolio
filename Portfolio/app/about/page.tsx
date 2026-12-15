@@ -31,7 +31,7 @@ export default function AboutPage(): ReactNode {
                 <T en="Before code, I studied economics and management. Today I learn by building my own projects, like LearnOva." fr="Avant le code, j’ai étudié l’économie et la gestion. Aujourd’hui, j’apprends en construisant mes propres projets, comme LearnOva." />
               </p>
               <p>
-                <T en="I’m looking for an internship to put my skills into practice, grow inside a team and gain my first professional experience." fr="Je cherche un stage pour mettre en pratique mes connaissances, progresser au sein d’une équipe et acquérir une première expérience professionnelle." />
+                <T en="Hifd comes from a simple wish: to always know the people I love are safe. I'm building it as my next big project, and it's coming soon." fr="Hifd vient d’un souhait simple : savoir que les gens que j’aime sont en sécurité. Je le construis comme mon prochain grand projet, et il arrive bientôt." />
               </p>
             </div>
           </div>
