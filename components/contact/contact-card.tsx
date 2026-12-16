@@ -34,8 +34,7 @@ export function ContactCard(): ReactNode {
                   <T en="Let’s connect" fr="Restons en contact" />
                 </h2>
                 <p className="max-w-[29ch] text-[18px] leading-[1.4] tracking-tight text-foreground/65 sm:text-[22px] mb-6">
-                  <T en="I’m looking for an internship. If your team has a place for a motivated junior developer, write to me." fr="Je cherche un stage. Si votre équipe a une place pour un développeur junior motivé, écrivez-moi." />
-                </p>
+                  <T en="Have an idea, a project or an internship to offer? I'm happy to talk about it." fr="Une idée, un projet ou un stage à proposer ? Je serais ravi d’en discuter." />                </p>
                 <ContactCardCtas />
               </div>
 
@@ -52,7 +51,7 @@ export function ContactCard(): ReactNode {
                     imageSrc="/linkedin.svg"
                   />
                   <SocialIcon
-                    href="https://github.com/csdgeschaft-a11y"
+                    href="https://github.com/chekri-said"
                     label="GitHub"
                     lucideIcon={Github}
                   />
